@@ -1,0 +1,17 @@
+{
+  "name": "Convertidor de Temperatura PWA",
+  "short_name": "TempConverter",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#0078d4",
+  "description": "Una aplicación sencilla para la conversión de unidades de temperatura en modo offline.",
+  "icons": [
+    {
+      "src": "./img/icono.jpeg",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
